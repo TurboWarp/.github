@@ -25,7 +25,7 @@ Guidelines:
  - No bounties for bugs you created yourself.
  - The bug needs to work on the latest version in git at the time of reporting.
  - The bounty can be paid in almost any format you desire or be donated to a charity of your choice. If you choose a charity, any reduced bounty will be increased to the full $20 USD.
- - Quality of report is a factor in bounty sizes.
+ - Quality of communication and report is a significant factor in bounty sizes. If you send the security email an inquiry about requirements or eligibility without including a real bug you found or a clear and specific genuine scope ambiguity, any report you send after will automatically receive the lowest possible quality multiplier because you are wasting everyone's time.
  - The decision about whether you get a bounty and its size is ultimately up to me.
 
 Examples of bugs that might not be eligible for a bounty:
